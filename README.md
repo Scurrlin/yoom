@@ -1,5 +1,5 @@
 # Yoom
-A professional-grade Zoom clone for all your video conferencing needs!
+A professional-grade Zoom clone for all your video conferencing needs. This project was last updated in December 2026 and is no longer maintained.
 
 ![banner_image](https://i.imgur.com/2SU0RsM.png)
 
