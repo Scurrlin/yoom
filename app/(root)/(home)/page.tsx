@@ -1,5 +1,8 @@
 import MeetingTypeList from '@/components/MeetingTypeList';
 
+// The clock below needs the time of each visit, not the time of the build
+export const dynamic = 'force-dynamic';
+
 const Home = () => {
   const now = new Date();
 
